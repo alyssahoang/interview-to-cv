@@ -1,0 +1,18 @@
+{
+  "headline": "Data Analyst | Reporting & Customer Operations",
+  "summary": "Data analyst with 6+ years of experience in retail and customer support, using SQL, Python and Power BI to automate reporting, agree KPIs and support operational decisions.",
+  "roles": {
+    "noordhaven_analyst": [
+      {"aid": "A03", "title": "Reporting automation", "text": "Automated reporting data preparation with Python and BigQuery, cutting processing from six hours to 45 minutes and giving two departments consistent reports."},
+      {"aid": "A05", "title": "KPI standardisation", "text": "Consolidated 30 Power BI dashboards into 12 by tracing sources with SQL and agreeing KPI definitions with owners, reducing recurring data requests by 20%."},
+      {"aid": "A04", "title": "Internal decision tool", "text": "Proposed and built a Streamlit application that brings 1,500 supplier profiles together, giving three procurement teams a consistent way to compare suppliers."},
+      {"aid": "A06", "title": "Returns analysis", "text": "Analysed returns from 40 Dutch and Belgian stores by product and reason, leading buyers to change the size guidance for two product lines."}
+    ],
+    "brightdesk_analyst": [
+      {"aid": "A02", "title": "Workforce planning", "text": "Built a rolling demand forecast in Excel and Power Query for approximately 50,000 monthly service requests, reducing WAPE from 30% to 18% and supporting weekly staffing."},
+      {"aid": "A01", "title": "Customer satisfaction", "text": "Analysed support tickets and surveys to prioritise coaching across a 120-agent multilingual operation, helping raise satisfaction from approximately 78% to 88% within four months."}
+    ]
+  },
+  "projects": ["churn", "energy"],
+  "skills": {"Analysis & BI": ["SQL", "Power BI", "Excel", "Power Query", "Statistics"], "Data & automation": ["Python", "BigQuery", "Streamlit", "Scikit-learn"]}
+}

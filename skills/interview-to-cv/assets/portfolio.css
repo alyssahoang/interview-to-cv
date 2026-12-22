@@ -1,0 +1,38 @@
+@page { size: __PAPER__; margin: 12mm 15mm 10mm; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, Helvetica, sans-serif; font-size: 9.4pt; line-height: 1.33; color: #374151; }
+a { color: #1d4ed8; text-decoration: none; }
+header { display: grid; grid-template-columns: auto 1fr auto; column-gap: 14px; align-items: start;
+         border-bottom: 1.3px solid #1b2e4a; padding-bottom: 9px; margin-bottom: 4px; }
+header .name { grid-column: 2; grid-row: 1; text-align: center; }
+header .contact { grid-column: 1; grid-row: 1; color: #4b5563; line-height: 1.55; }
+header .links { grid-column: 3; grid-row: 1; text-align: right; line-height: 1.55; }
+h1 { margin: 0; font-size: 18pt; white-space: nowrap; line-height: 1.1; color: #1b2e4a; letter-spacing: 0.2px; }
+.headline { margin: 4px 0 0; font-size: 11pt; color: #4b5563; }
+section { border-bottom: 1px solid #cbd5e1; padding: 6px 0 7px; }
+section:last-child { border-bottom: 0; }
+h2 { margin: 0 0 5px; font-size: 10.5pt; letter-spacing: 0.4px; color: #1b2e4a; text-transform: uppercase;
+     break-after: avoid; }
+p { margin: 0; }
+.row { display: flex; justify-content: space-between; gap: 12px; align-items: baseline; }
+.row .t { color: #1b2e4a; }
+.row .d { color: #6b7280; white-space: nowrap; }
+.sub { color: #6b7280; font-size: 8.8pt; margin-top: 1px; }
+.edu, .proj, li { break-inside: avoid; }
+.row, .sub { break-after: avoid; }
+.role + .role { margin-top: 7px; }
+.edu + .edu { margin-top: 2px; }
+ul { margin: 3px 0 0; padding-left: 14px; }
+li { margin: 1.5px 0; }
+li b { color: #1b2e4a; }
+.skill { margin: 2px 0; }
+.skill b { color: #1b2e4a; font-weight: bold; }
+.with-img { display: grid; grid-template-columns: 1fr 1.45in; gap: 14px; align-items: start; }
+.ptitle { color: #1b2e4a; }
+.stack { color: #6b7280; font-size: 8.8pt; margin: 1px 0 2px; }
+.plink { white-space: nowrap; font-size: 9pt; margin-left: 10px; }
+.proj + .proj { margin-top: 5px; }
+.proj ul { margin-top: 1px; }
+figure { margin: 2px 0 0; text-align: center; }
+figure img { width: 100%; display: block; border: 1px solid #cbd5e1; border-radius: 4px; }
+figcaption { color: #6b7280; font-size: 8.3pt; margin-top: 3px; }

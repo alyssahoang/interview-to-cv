@@ -1,0 +1,28 @@
+@page { size: __PAPER__; margin: 33pt 34pt 28pt; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Calibri, Carlito, Arial, sans-serif; font-size: 11pt; line-height: 13.45pt;
+       color: #202020; font-variant-ligatures: none; }
+a { color: #18364b; text-decoration: none; }
+p { margin: 0; }
+header { display: grid; grid-template-columns: 1fr auto 1fr; column-gap: 10pt; align-items: start; }
+header .contact { font-size: 10pt; }
+header .contact a { font-size: 11pt; }
+header .contact, header .links { padding-top: 10pt; line-height: 14.4pt; }
+header .links { text-align: right; }
+header .name { text-align: center; }
+h1 { margin: 0; font-size: 20pt; line-height: 24pt; white-space: nowrap; }
+.headline { line-height: 15pt; color: #252655; }
+section { margin-top: 7pt; }
+section.positioning { margin-top: 6pt; }
+h2 { margin: 0 0 3.4pt; padding-bottom: 1.7pt; border-bottom: 0.75pt solid #72738a; font-size: 11pt;
+     font-weight: normal; text-transform: uppercase; color: #252655; break-after: avoid; }
+.row { display: flex; justify-content: space-between; gap: 12pt; align-items: baseline; break-after: avoid; }
+.row .d { white-space: nowrap; }
+.role .row .d { font-weight: bold; }
+.role .company, .role .company .d { font-size: 9pt; line-height: 12pt; font-style: italic; font-weight: normal; }
+.role + .role, .proj + .proj { margin-top: 2.8pt; }
+.proj .d a { font-size: 10pt; text-decoration: underline; }
+.edu, .proj, li { break-inside: avoid; }
+ul { margin: 1.2pt 0 0; padding: 0; list-style: none; }
+li { padding-left: 12.8pt; text-indent: -9.9pt; }
+li::before { content: "\2022"; display: inline-block; width: 9.9pt; text-indent: 0; }
